@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #ffeed9;
+  --foreground: #1a4c59;
+
+  --primary: #1a4c59;
+  --secondary: #c18652;
+  --accent: #e9c5a2;
+
+  --card: #ffffff;
+  --muted: #e9c5a2;
+  --border: #e9c5a2;
+}
+
+.dark {
+  --background: #142d32;
+  --foreground: #ffeed9;
+
+  --primary: #e9c5a2;
+  --secondary: #c18652;
+  --accent: #31545a;
+
+  --card: #1e3b41;
+  --muted: #29464c;
+  --border: #426168;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.center {
+  justify-content: center;
+}
